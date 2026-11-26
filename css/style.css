@@ -1,0 +1,470 @@
+/* ^ global style */
+
+:root {
+    --main-color: #CBFE1C;
+    --hover-color: #CBFE1C;
+    --background-color: #0B0E13;
+    --background-color2: #0F1421;
+    --text-color: #F1F1F1;
+    --text-color2: #CCD0D6;
+}
+
+body {
+    font-family: "Chakra Petch", sans-serif;
+    background-color: #0B0E13;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+* {
+    scroll-padding-top: 73.6px;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Days One", sans-serif;
+}
+
+a,
+span {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.pt-10 {
+    padding-top: 10rem;
+}
+
+.max-w-500 {
+    max-width: 31.25rem;
+}
+
+.max-w-1250 {
+    max-width: 78.3rem;
+}
+
+.w-60 {
+    width: 650px;
+}
+
+.w-65 {
+    width: 70%;
+}
+
+img {
+    display: block;
+}
+
+.text-color1 {
+    color: var(--main-color);
+}
+
+.text-color2 {
+    color: var(--text-color);
+}
+
+.text-color3 {
+    color: var(--text-color2);
+}
+
+.text-color4 {
+    color: var(--background-color);
+}
+
+.text-color5 {
+    color: #99A1AF;
+}
+
+.bg-color {
+    background-color: var(--background-color);
+}
+
+.bg-color2 {
+    background-color: var(--background-color2);
+}
+
+.bg-color3 {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-color4 {
+    background-color: #1A1A1A;
+}
+
+.bg-color5 {
+    background-color: #1E2939;
+}
+
+.bg-color6 {
+    background-color: #0F1624;
+}
+
+.bg-color7 {
+    background: linear-gradient(to right, #CBFE1C, rgb(20, 224, 114));
+}
+
+.bg-color8 {
+    background-color: #364153;
+}
+
+.btn-bg {
+    background-color: var(--main-color);
+}
+
+.btn-special {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-special::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+    transform: skewX(25deg);
+    transition: left 1s;
+}
+
+.btn-special:hover::before {
+    left: 130%;
+}
+
+.form-control-lg {
+    font-size: 18px;
+}
+
+/* ==================================== */
+/* ^ 1- navbar */
+.navbar-nav .nav-link.active {
+    color: var(--main-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-color);
+}
+
+.navbar-nav .nav-link.active:hover {
+    color: var(--hover-color);
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    color: var(--hover-color);
+}
+
+.nav-icon i {
+    cursor: pointer;
+}
+
+.nav-icon i:hover {
+    color: var(--hover-color);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* ===================================== */
+/* ^ 2- hero */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.btn-special:hover {
+    background-color: #A4CE1A;
+    color: #0B0E13;
+}
+
+header .btn-outline-light {
+    color: var(--main-color);
+    border-color: var(--main-color);
+    --bs-btn-hover-border-color: var(--hover-color);
+}
+
+header .btn-outline-light:hover {
+    background-color: var(--main-color);
+}
+
+.img-hero img {
+    width: 100%;
+    aspect-ratio: 6 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.img-hero {
+    width: 100%;
+    background-image: linear-gradient(135deg, var(--main-color) 80%, #14E072);
+    border: 4px solid transparent;
+}
+
+.span-hero {
+    position: absolute;
+    top: 80%;
+    left: -10%;
+}
+
+/* ===================================== */
+/* ^ 3- our games */
+.our-span::after {
+    content: "";
+    background: linear-gradient(to right, var(--main-color), rgba(0, 0, 0, 0.5));
+    width: 50px;
+    height: 2.5px;
+    display: inline-block;
+    margin-inline: 15px;
+}
+
+.our-span::before {
+    content: "";
+    background: linear-gradient(to left, var(--main-color), rgba(0, 0, 0, 0.5));
+    width: 50px;
+    height: 2.5px;
+    display: inline-block;
+    margin-inline: 15px;
+}
+
+.inner-games {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border 500ms;
+}
+
+.inner-games:hover {
+    border: 2px solid var(--main-color);
+}
+
+.inner-games img {
+    transition: transform 500ms;
+}
+
+.inner-games:hover img {
+    transform: scale(1.05);
+}
+
+.layer {
+    opacity: 0;
+    background-image: linear-gradient(to top, var(--main-color) 0%, rgba(0, 0, 0, 0.1) 60%);
+    transition: opacity 500ms;
+}
+
+.layer:hover {
+    opacity: 1;
+}
+
+.games-logoo .span-games1 {
+    transform: translatey(-100px);
+    transition: transform 600ms;
+}
+
+.inner-games:hover .span-games1 {
+    transform: translatey(0);
+}
+
+.games-logoo .span-games2 {
+    left: 125px;
+    transform: translatey(-100px);
+    transition: transform 600ms;
+}
+
+.inner-games:hover .span-games2 {
+    transform: translatey(0);
+}
+
+.layer .title-card {
+    transform: translatey(100px);
+    transition: transform 600ms;
+}
+
+.inner-games:hover .title-card {
+    transform: translatey(0);
+}
+
+.nemo .btn-outline-light {
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-color: #CBFE1C;
+    --bs-btn-active-color: #CBFE1C;
+    --bs-btn-hover-border-color: #CBFE1C;
+    --bs-btn-active-border-color: #CBFE1C;
+    --bs-btn-active-bg: transparent;
+}
+
+.btn-out-games .btn-outline-light {
+    color: var(--main-color);
+    border-color: var(--main-color);
+    --bs-btn-hover-border-color: var(--hover-color);
+}
+
+.btn-out-games .btn-outline-light:hover {
+    background-color: var(--main-color);
+    color: black;
+}
+
+/* ===================================== */
+/* ^ 4- what we do */
+.service-card .service-icon {
+    transition: background-color 500ms, color 500ms;
+}
+
+.service-card:hover .service-icon {
+    background-color: var(--main-color);
+    color: #1A1A1A;
+}
+
+.service-card {
+    border-color: #1E2939;
+    transition: border-color 500ms;
+}
+
+.service-card:hover {
+    border-color: var(--main-color);
+}
+
+.service-card-img {
+    border-color: var(--main-color);
+}
+
+.service-card .corner {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: var(--main-color);
+}
+
+.corner-top {
+    top: 15px;
+    left: 15px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: transform 300ms ease, opacity 100ms;
+}
+
+.corner-bottom {
+    bottom: 15px;
+    right: 15px;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform 300ms ease, opacity 100ms;
+}
+
+.service-card:hover .corner-top {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.service-card:hover .corner-bottom {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* ===================================== */
+/* ^ 5- animation-icons */
+.main-icons::before {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 3px;
+    margin: 0 auto;
+    background: linear-gradient(to right, transparent, var(--main-color), transparent);
+    box-shadow: 0 0 15px #CBFE1C;
+}
+
+.first-row,
+.second-row {
+    width: fit-content;
+    animation: icons 20s linear infinite;
+}
+
+@keyframes icons {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.second-row {
+    animation-direction: reverse;
+}
+
+/* ===================================== */
+/* ^ 6- our team */
+.team-card {
+    cursor: pointer;
+}
+
+.team-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+
+    backdrop-filter: grayscale(1);
+    -webkit-backdrop-filter: grayscale(1);
+
+    transition: transform 800ms ease;
+}
+
+.team-card:hover::after {
+    transform: translateY(-100%);
+}
+
+.team-tag {
+    writing-mode: vertical-rl;
+    letter-spacing: 1px;
+}
+
+/* ===================================== */
+/* ^ 7- contact us */
+.contact .contact-card a:hover {
+    background-color: #273B1F;
+}
+
+form textarea {
+    resize: none;
+}
+
+.form-control:focus {
+    background-color: #364153;
+    border: 2px solid var(--main-color);
+    box-shadow: none;
+}
+
+.form-select:focus {
+    background-color: #364153;
+    border: 2px solid var(--main-color);
+    box-shadow: none;
+}
+
+.form-check-input:focus {
+    background-color: #364153;
+    border: 2px solid var(--main-color);
+    box-shadow: none;
+}
+
+.form-check-input {
+    background-color: #CCD0D6;
+}
+
+/* ===================================== */
